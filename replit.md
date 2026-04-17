@@ -16,6 +16,22 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Map & Key Consulting (`artifacts/mapkey`)
+- **Type**: react-vite (frontend only, no backend)
+- **Preview path**: `/`
+- **Stack**: React + Tailwind CSS + Wouter routing + Framer Motion
+- **Language**: Russian (default) + Uzbek toggle (stored in localStorage)
+- **Pages**: Home, About, Services, Countries, News, Contacts
+- **Key files**:
+  - `src/App.tsx` — root with Wouter router + LanguageProvider
+  - `src/hooks/use-language.tsx` — i18n context (RU/UZ)
+  - `src/lib/i18n.ts` — translation strings
+  - `src/components/layout/Navbar.tsx` — responsive navbar with burger menu
+  - `src/components/layout/Footer.tsx` — footer
+  - `src/pages/` — all 6 pages
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages

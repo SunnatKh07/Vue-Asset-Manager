@@ -1,0 +1,292 @@
+Create a full scalable website project using Vue 3 + Tailwind CSS.
+
+IMPORTANT:
+- The design must match this reference as close as possible:
+https://consalting-map-key.vercel.app/
+- Keep the layout structure, spacing, and visual hierarchy
+- Style must remain minimalistic, clean, modern
+- Main colors: white + blue tones
+- Accent buttons: green
+- Add image placeholders (planes, travel, lifestyle) to avoid empty UI
+- Do NOT redesign structure — only improve visually slightly
+
+----------------------------------
+TECH STACK & ARCHITECTURE
+----------------------------------
+
+- Vue 3 (Composition API)
+- Tailwind CSS
+- JavaScript (no TypeScript)
+- Vue Router (proper scalable routing)
+- Component-based architecture (VERY IMPORTANT)
+
+Create reusable components:
+- Navbar.vue
+- Footer.vue
+- Button.vue
+- SectionWrapper.vue
+- Card.vue
+- Form.vue
+
+Project must be scalable:
+- I will add 20+ pages later
+- Use clean folder structure
+- Pages must be easy to extend
+- Reuse components everywhere
+
+----------------------------------
+LAYOUT & RESPONSIVE
+----------------------------------
+
+- Use container-based layout system
+- Max content width: 1440px
+- Content MUST NOT exceed 1440px
+- Center all content
+
+- Fully responsive:
+  - Desktop
+  - Tablet
+  - Mobile
+
+- Use breakpoints:
+  1440px, 1024px, 768px, 480px
+
+- Mobile-first approach
+- Burger menu required
+
+----------------------------------
+LANGUAGE SYSTEM (IMPORTANT)
+----------------------------------
+
+- Default language: Russian
+- Add Uzbek language toggle
+
+- Create language switch button (RU / UZ)
+- Store selected language in localStorage
+- Language must persist across all pages
+- Do NOT reset language on navigation
+
+----------------------------------
+PAGES STRUCTURE
+----------------------------------
+
+Create pages:
+
+1. Home
+2. About
+3. Services
+4. Countries (empty for now)
+5. News (empty for now)
+6. Contacts
+
+Navbar must navigate to all pages.
+
+----------------------------------
+HOME PAGE STRUCTURE
+----------------------------------
+
+HEADER:
+- Logo: MAPKEY
+- Menu: О нас, Услуги, Страны, Новости, Контакты
+- Search input: "Поиск..."
+- Social icons: ✈️ ▶️ 📸 🎵
+- Button: "Подобрать программу"
+
+HERO:
+- Title:
+"Помогаем получить визу и переехать за границу"
+- Description:
+"Полное сопровождение на каждом этапе — от выбора страны до полной адаптации после переезда."
+- Button: "Получить консультацию"
+- Add image placeholders
+
+SERVICES:
+- DS-160 / DS-260
+- Green Card
+- Запись в посольство
+- Визы / ВНЖ
+- Обучение
+- Бизнес и финансы
+- Документы
+
+HOW WE WORK:
+- Анализ ситуации
+- Подбор решения
+- Подготовка документов
+- Сопровождение
+
+ADVANTAGES:
+- Проверенные партнеры
+- Экономия расходов
+- Сопровождение
+- Индивидуальный подход
+
+WHO IT'S FOR:
+- Переезд
+- Обучение
+- Бизнес
+- Путешествия
+
+COUNTRIES:
+- США
+- Канада
+- Великобритания
+- Европа
+
+ABOUT:
+Short company description
+
+CTA:
+- Получите консультацию
+- Оставить заявку
+
+FOOTER:
+- Company info
+- Services
+- Navigation
+- Contacts
+
+----------------------------------
+ABOUT PAGE STRUCTURE
+----------------------------------
+
+HEADER (same as Home)
+
+BREADCRUMB:
+Главная › О компании
+
+TITLE:
+О компании
+
+CONTENT:
+
+Иммиграционный консалтинг «Map & Key Consulting»
+
+Мы — команда специалистов по визам, обучению и переезду за границу. Помогаем клиентам пройти весь путь: от выбора страны до адаптации после переезда.
+
+Работаем с 2018 года и за это время выстроили систему, которая позволяет минимизировать ошибки и ускорить процесс оформления документов.
+
+Мы не просто консультируем — мы сопровождаем и берем на себя ключевые этапы:
+- подбор направления
+- подготовка документов
+- подача
+- помощь после переезда
+
+SECTION:
+С чем мы помогаем
+- Визы и ВНЖ
+- Обучение
+- Трудоустройство
+- Подбор жилья
+- Бизнес-иммиграция
+- Лечение и роды
+- Адаптация
+
+SECTION:
+Как мы работаем
+- Заполнение анкет
+- Анализ ситуации
+- Подбор решения
+- Подготовка документов
+- Сопровождение
+
+SECTION:
+Почему выбирают нас
+- Разные страны
+- Индивидуальный подход
+- Проверенные партнеры
+- Полное сопровождение
+
+SECTION:
+Наша задача
+(используй текст полностью)
+
+CTA BLOCK:
+Получите консультацию
+Оставить заявку
+
+----------------------------------
+SERVICES PAGE STRUCTURE
+----------------------------------
+
+TITLE:
+Визы
+
+DESCRIPTION:
+(используй текст)
+
+SECTIONS:
+- Бизнес и инвестиции
+- Работа
+- Образование
+- Туризм
+
+HELP SECTION:
+- анализ ситуации
+- подбор визы
+- подготовка документов
+- запись в посольство
+- сопровождение
+
+IMPORTANT BLOCK:
+(про "мы не оформляем визы за вас")
+
+CTA:
+Оставить заявку
+
+----------------------------------
+COUNTRIES PAGE
+----------------------------------
+
+- Empty layout
+- Only title + placeholder blocks
+
+----------------------------------
+NEWS PAGE
+----------------------------------
+
+- Empty layout
+- Blog-style grid placeholder
+
+----------------------------------
+CONTACTS PAGE STRUCTURE
+----------------------------------
+
+TITLE:
+Связаться с нами
+
+CONTACT INFO:
+- Телефон
+- Email
+- Telegram / WhatsApp
+- Адрес
+
+FORM:
+- Имя
+- Фамилия
+- Email
+- Телефон
+- Мессенджер (select)
+- Сообщение
+
+CTA:
+Оставить заявку
+
+----------------------------------
+UI / UX DETAILS
+----------------------------------
+
+- Use clean spacing
+- Use grid layout
+- Use cards
+- Add hover states
+- Add subtle animations
+- Keep minimalism
+
+----------------------------------
+FINAL RULE
+----------------------------------
+
+- Do NOT break design structure
+- Do NOT overcomplicate UI
+- Keep it scalable and clean
